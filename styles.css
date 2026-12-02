@@ -137,6 +137,28 @@ h1 {
   text-decoration: none !important;
 }
 
+summary.example-projects-button {
+ display: block;
+ width: fit-content;
+ margin: 0 auto;
+ background-color: #6b7280;
+ color: white;
+ padding: 10px 16px;
+ border-radius: 8px;
+ font-weight: 500;
+ cursor: pointer;
+ list-style: none;
+ transition: background-color 0.3s ease;
+}
+
+summary.example-projects-button:hover {
+ background-color: #4b5563;
+}
+
+summary.example-projects-button::-webkit-details-marker {
+ display: none;
+}
+
 main { padding: 10px 0 36px; }
 
 .card {
