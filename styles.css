@@ -179,6 +179,59 @@ main { padding: 10px 0 36px; }
   text-align: center;
 }
 
+.winner-list {
+  display: grid;
+  gap: 24px;
+}
+
+.winner-place {
+  padding-top: 18px;
+  border-top: 1px solid rgba(17, 24, 39, 0.14);
+}
+
+.winner-place:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.winner-rank {
+  margin: 0 0 12px;
+  color: #970a0a;
+  font-size: 1.15rem;
+}
+
+.winner-projects {
+  display: grid;
+  gap: 12px;
+}
+
+.winner-project {
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid rgba(17, 24, 39, 0.12);
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+.winner-project h4 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.project-team {
+  margin: 0;
+  color: var(--muted);
+}
+
+.project-resources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin: 10px 0 0;
+  padding-left: 18px;
+}
+
 h2 { margin-top: 0; text-align: center;font-size: 1.25rem; }
 h3 { margin-top: 0; margin-left: 0.6cm; font-size: 1rem; }
 
@@ -235,6 +288,5 @@ a:hover {
 .note {
   font-weight: bold;
 }
-
 
 
